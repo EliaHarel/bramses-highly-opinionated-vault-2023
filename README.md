@@ -42,7 +42,7 @@ Philosophies we'll encounter along the way:
 - [CODE](#code) ([Tiago Forte](https://fortelabs.com/))
 - [Progressive Summarization](#progressive-summarization) [(o)](#progressive%20summarization) ([Tiago Forte](https://fortelabs.com/))
 - [Zettelkasten](#zettelkasten) ([Niklas Luhmann](https://en.wikipedia.org/wiki/Niklas_Luhmann))
-- [Digital Garden](#digital-garden) [(o)](#digital%20garden) ([Andy Matuschack](https://andymatuschak.org/))
+- [Digital Gardening](#digital-gardening) [(o)](#digital%20gardening) ([Andy Matuschack](https://andymatuschak.org/))
 - [An unexamined life is not worth living](#An-unexamined-life-is-not-worth-living) [(o)](#An%20unexamined%20life%20is%20not%20worth%20living) ([Socrates](https://en.wikipedia.org/wiki/Socrates))
 - [Jamming](#jamming) (Music Production)
 - [AGILE](#agile) (Software Development Project Management)
